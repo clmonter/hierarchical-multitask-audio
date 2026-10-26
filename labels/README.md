@@ -2,10 +2,10 @@
 
 Label files for the 5-second audio chunks used in all experiments.
 
-| File | Split | Chunks | Source recordings |
+| File | Split | Chunks | 
 |---|---|---|---|
-| `development_25_chunk.csv` | Training | 9,605 | 112 |
-| `evaluation_25_chunk.csv` | Test | 3,950 | 136 |
+| `development_25_chunk.csv` | Training | 9,605  |
+| `evaluation_25_chunk.csv` | Test | 3,950 |
 
 ## Format
 
