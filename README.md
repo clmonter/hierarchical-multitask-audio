@@ -122,8 +122,8 @@ loss = a · BCE(events) + (1 − a) · CE(scenes)
 ## Installation
 
 ```bash
-git clone <repository-url>
-cd <repository-directory>
+git clone https://github.com/clmonter/hierarchical-multitask-audio
+cd https://github.com/clmonter/hierarchical-multitask-audio
 pip install -r requirements.txt
 ```
 
