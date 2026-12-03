@@ -4,7 +4,7 @@
 
 ### *Hierarchical Interpretable Multitask Audio Representation Learning: An Analysis of Event–Scene Relationships through the Information Bottleneck*
 
-**Claudia Montero-Ramírez**, Alba Martínez-Serrano, and Carmen Peláez-Moreno · 2026
+**Claudia Montero-Ramírez**, Alba Martínez-Serrano, Harold Molina-Bulla and Carmen Peláez-Moreno · 2026
 
 📄 **[Read the paper on arXiv](https://arxiv.org/abs/2610.21520)**
 
